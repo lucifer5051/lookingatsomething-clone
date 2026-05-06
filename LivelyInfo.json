@@ -5,6 +5,6 @@
   "Preview": "thumbnail.png",
   "Desc": "Interactive weather canvas artwork.",
   "Author": "Rafaël Rozendaal & Reinier Feijen",
-  "Type": 0,
+  "Type": 1,
   "FileName": "index.html"
 }
