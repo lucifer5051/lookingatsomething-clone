@@ -1,0 +1,10 @@
+{
+  "AppVersion": "2.0.0.0",
+  "Title": "Looking At Something",
+  "Thumbnail": "thumbnail.png",
+  "Preview": "thumbnail.png",
+  "Desc": "Interactive weather canvas artwork.",
+  "Author": "Rafaël Rozendaal & Reinier Feijen",
+  "Type": 0,
+  "FileName": "index.html"
+}
